@@ -1,26 +1,26 @@
 # Dependencies
-markdown:         redcarpet
-highlighter:      pygments
+markdown: kramdown
+highlighter: rouge
 
 # Permalinks
-permalink:        pretty
+permalink: pretty
 
-# Setup
-title:            'Sophie M. Jewell'
-tagline:          'An astrophysics PhD student at the University of Oxford'
-description:      ''
-email:            'sophie.jewell@physics.ox.ac.uk'
-url:              'http://sophmjewell.github.io'
-baseurl:          ''
+# Site details
+title: "Sophie M. Jewell"
+tagline: "Astrophysics PhD Student"
+description: "Personal academic website"
+
+url: "https://sophmjewell.github.io"
+baseurl: ""
+
+# Personal details shown in the sidebar
+position: "PhD Student in Astrophysics"
+university: "University of Oxford"
+email: "sophie.jewell@physics.ox.ac.uk"
+orcid: "0009-0002-5856-2834"
 
 author:
-  name:           'Mark Otto'
-  url:            https://twitter.com/mdo
+  name: "Sophie M. Jewell"
 
-paginate:         5
-
-# Custom vars
-version:          2.1.0
-
-github:
-  repo:           https://github.com/poole/hyde
+# Custom variables
+version: 1.0
