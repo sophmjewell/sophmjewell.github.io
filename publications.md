@@ -5,7 +5,8 @@ permalink: /publications/
 ---
 
 A full and current list of my publications is available through my
-[ORCID profile](https://orcid.org/0000-0000-0000-0000).
+[ORCID profile](https://orcid.org/0009-0002-5856-2834). You can also
+view them on [ADS](https://ui.adsabs.harvard.edu/public-libraries/o16ZB6c7R4qwsCLhKL55wQ)
 
 ## Publications
 
